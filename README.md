@@ -51,3 +51,8 @@ If you find [C3Bench](https://github.com/step-out/C3Bench) useful for your resea
    ISBN={979-8-89176-332-6},
 }
 ```
+
+## ⚖️ License
+
+- **Code**: Released under the [MIT License](LICENSE).
+- **Dataset**: [`ChengqianMa/C3`](https://huggingface.co/datasets/ChengqianMa/C3) is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
